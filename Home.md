@@ -9,4 +9,4 @@ It's a pretty bare basic language. The basics of the basics. The
 
 ![image](https://github.com/Beheadedstraw/YAPL/assets/5951719/47b453f7-f3cb-4c5f-a87b-c150757ab241)
 
-Anyways, if you wanna learn how this dog shit language works, check out the barely updated docs here.
+Anyways, if you wanna learn how this dog shit language works, check out the barely updated docs [here](https://github.com/Beheadedstraw/YAPL/wiki/Docs).
