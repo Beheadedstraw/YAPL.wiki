@@ -46,7 +46,9 @@ We call the LOOP function, and tell it to LOOP through the variable $test. Then 
 ## IF/ELSE
 IF is your conditional function that's in basically every language known to mankind. Write now we only handle the IF part, still working on that ELSE bit. Either way it works with numbers and boolean logic right now. An example of this is:
 ```yaml
-- [IF, $total_sub, LT, 20, PRINT, "It's less than 20"]
+- [IF, 9.4, LTEQ, 9.6, [
+    [PRINT, ["It's less than 20"]]
+  ]]
 ```
 Here we check if $total_sub is LT (less than) the number 20, if so, we PRINT the statement. The IF/ELSE code is something I'll be working on in somewhat earnest because it's sort of fucking important for any programming language. Right now you can use `GT, LT, EQ, LTEQ, GTEQ` to compare with. They should be self explanatory, so you don't need to have worked at IBM with their 10,000 stupid ass acronyms to understand it. Keep an eye out for that merge coming in the coming days, weeks, months... or as Blizzard Games likes to say Soon™ to get that ELSE bit working.
 
