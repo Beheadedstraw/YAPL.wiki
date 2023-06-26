@@ -29,6 +29,9 @@ Variables have the telltale, all-knowing, hard to miss $ sign. If it has $ at th
 
 Variables currently have 2 types, numbers and strings. The language itself handles the differences on it's own for the most part so you don't have to worry about it much, _you're welcome_.
 
+## A Note about Integers and Floats
+I'm too damn lazy to have Int and Float types. So everything's a fucking float. Deal with it.
+
 ## Loops
 LOOP is your basic foreach loop in YAPL. It's pretty simple to use, as seen in this example:
 ```yaml
