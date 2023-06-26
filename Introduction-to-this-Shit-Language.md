@@ -1,4 +1,4 @@
-# The Docs
+# Introduction to this Shit Language
 
 Don't expect me to go over things here like Bill Nye. I always hated writing documentation, but we'll get through this. Together! Forever!
 
