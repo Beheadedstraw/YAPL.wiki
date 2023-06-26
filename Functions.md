@@ -22,6 +22,8 @@ Example: `[SUBTRACT, [2,2], $total]`
 Return:
 Standard IF function that compares a number or variable to another and performs functions if its true.
 
+> THIS ONLY WORKS WITH NUMBERS FOR NOW. SOMEDAY ILL ADD STRING COMPARISONS BUT TODAY IS NOT THAT DAY.
+
 Example: 
 ```yaml
 - [IF, 9.4, LTEQ, $total, [
