@@ -46,7 +46,7 @@ We call the LOOP function, and tell it to LOOP through the variable $test. Then 
 ## IF/ELSE
 IF is your conditional function that's in basically every language known to mankind. Write now we only handle the IF part, still working on that ELSE bit. Either way it works with numbers and boolean logic right now. An example of this is:
 ```yaml
-- [IF, 9.4, LTEQ, 9.6, [
+- [IF, 10, LTEQ, 20, [
     [PRINT, ["It's less than 20"]]
   ]]
 ```
