@@ -57,7 +57,7 @@ FUNCTION1:
   - [PRINT, ["This Function method is working"]]
   - [PRINT, ["And another one"]]
 ```
-Then to call it you'd simple use:
+Then to call it you'd simply use:
 ```yaml
 - [FUNC, FUNCTION1]
 ```
