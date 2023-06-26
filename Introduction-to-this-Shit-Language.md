@@ -49,3 +49,23 @@ IF is your conditional function that's in basically every language known to mank
 - [IF, $total_sub, LT, 20, PRINT, "It's less than 20"]
 ```
 Here we check if $total_sub is LT (less than) the number 20, if so, we PRINT the statement. The IF/ELSE code is something I'll be working on in somewhat earnest because it's sort of fucking important for any programming language. Right now you can use `GT, LT, EQ, LTEQ, GTEQ` to compare with. They should be self explanatory, so you don't need to have worked at IBM with their 10,000 stupid ass acronyms to understand it. Keep an eye out for that merge coming in the coming days, weeks, months... or as Blizzard Games likes to say Soon™ to get that ELSE bit working.
+
+## Functions
+Yea we got functions, kinda, sorta. Functions can be added as another collection in your YAML file. So just like the `START` collection you can have something like:
+```yaml
+FUNCTION1:
+  - [PRINT, ["This Function method is working"]]
+  - [PRINT, ["And another one"]]
+```
+Then to call it you'd simple use:
+```yaml
+- [FUNC, FUNCTION1]
+```
+You can even call functions in `LOOP` and `IF`, an example of that would be:
+```yaml
+  - [LOOP, $test, [
+      [PRINT, [$line]],
+      [FUNC, FUNCTION1]
+    ]]
+```
+Currently `FUNC`s don't have private variables. Sharing is caring, but now that I think about it I'll probably need to do something about that since larger codesets would become a shitshow with dodging already used variable names. Maybe I'll do that this next month or something.
