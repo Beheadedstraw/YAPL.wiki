@@ -64,7 +64,7 @@ FUNCTION1:
 ```
 Then to call it you'd simply use:
 ```yaml
-- [FUNC, FUNCTION1]
+- [FUNCTION1]
 ```
 You can even call functions in `LOOP` and `IF`, an example of that would be:
 ```yaml
