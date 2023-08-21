@@ -5,7 +5,7 @@ And how they... should work...
 Return:
 Prints the fucking string. You can concatenate shit by just adding to the list.
 
-Example: `["Print ", $this_var, " with this string"]`
+Example: `[PRINT, [$this_var, " with this string"]]`
 
 ### [ADD,[],$VAR]
 Return:
