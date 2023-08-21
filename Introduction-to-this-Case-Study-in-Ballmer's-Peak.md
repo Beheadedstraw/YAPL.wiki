@@ -44,10 +44,13 @@ LOOP is your basic foreach loop in YAPL. It's pretty simple to use, as seen in t
 We call the LOOP function, and tell it to LOOP through the variable $test. Then an argument as an array, we give it instruction arrays to run on each iteration of $test. As of this writing the only way to get the iteration data is by using the $line variable. I'm too fucking lazy to code custom iterators, so if someone wants to grab that, have at it my thirsty friend.
 
 ## IF/ELSE
-IF is your conditional function that's in basically every language known to mankind. Write now we only handle the IF part, still working on that ELSE bit. Either way it works with numbers and boolean logic right now. An example of this is:
+IF is your conditional function that's in basically every language known to mankind. ~~Right now we only handle the IF part, still working on that ELSE bit~~ ELSE is based on the 6th argument in the IF condition. If there's a 6th argument then it will run those tokens if the initial condition is False. This currently works with numbers and boolean logic right now as well with CONTAIN and NOTCONTAIN for text/number searching. An example of this is:
 ```yaml
 - [IF, 10, LTEQ, 20, [
-    [PRINT, ["It's less than 20"]]
+    [PRINT, ["It's less than or equal to 20"]]
+  ],
+  [
+    [PRINT, ["It's greater than 20"]]
   ]]
 ```
 Here we check if $total_sub is LT (less than) the number 20, if so, we PRINT the statement. The IF/ELSE code is something I'll be working on in somewhat earnest because it's sort of fucking important for any programming language. Right now you can use `GT, LT, EQ, LTEQ, GTEQ` to compare with. They should be self explanatory, so you don't need to have worked at IBM with their 10,000 stupid ass acronyms to understand it. Keep an eye out for that merge coming in the coming days, weeks, months... or as Blizzard Games likes to say Soon™ to get that ELSE bit working.
