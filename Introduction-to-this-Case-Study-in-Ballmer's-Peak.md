@@ -70,7 +70,7 @@ You can even call functions in `LOOP` and `IF`, an example of that would be:
 ```yaml
   - [LOOP, $test, [
       [PRINT, [$line]],
-      [FUNC, FUNCTION1]
+      [FUNCTION1]
     ]]
 ```
 Currently `FUNC`s don't have private variables. Sharing is caring, but now that I think about it I'll probably need to do something about that since larger codesets would become a shitshow with dodging already used variable names. Maybe I'll do that this next month or something.
